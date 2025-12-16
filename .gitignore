@@ -1,0 +1,14 @@
+# Entornos virtuales
+.venv/
+
+# Cach�s y compilados
+__pycache__/
+.caches/
+
+# Logs y otros
+*.log
+
+# Para un proyecto ML típico, suele ser útil añadir también
+environments/
+*.tar.gz
+data/
